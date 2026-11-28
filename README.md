@@ -31,8 +31,8 @@ Precisa do **Python 3.10 ou mais novo** para Windows (https://www.python.org/dow
 **Para testar direto do código:** dê dois cliques em `run.bat`.
 
 **Para gerar o programa (.exe):** dê dois cliques em `build.bat`.
-Ele cria `dist\AgendaFofa\AgendaFofa.exe`. Pode mover a pasta `AgendaFofa` inteira para onde quiser
-(ex.: `C:\Programas\AgendaFofa`) e abrir o `.exe`.
+Ele cria `dist\Remember\Remember.exe`. Pode mover a pasta `Remember` inteira para onde quiser
+(ex.: `C:\Programas\Remember`) e abrir o `.exe`.
 
 **Quer um instalador (Setup.exe)?** Instale o [Inno Setup](https://jrsoftware.org/isinfo.php),
 abra `installer.iss` e clique em *Build ▸ Compile*. O instalador sai em `installer_output\`.
@@ -64,7 +64,7 @@ O Google exige que cada app tenha uma "chave" própria. Como o app é só seu, v
 6. Renomeie o arquivo baixado para **`credentials.json`** e coloque em:
 
    ```
-   %APPDATA%\AgendaFofa\
+   %APPDATA%\Remember\
    ```
    (cole esse caminho na barra do Explorador de Arquivos; a pasta é criada na primeira execução.
    Se o app reclamar que falta o arquivo, o botão **Abrir a pasta** leva você até lá.)
@@ -115,7 +115,7 @@ cada um com balãozinho no canto da tela. **Soneca** adia 5 minutos.
   (`.wav`, `.mp3`, `.ogg`, `.flac`, `.m4a`…, até 20 MB). Ele toca por até 20 segundos, e
   fecha quando você clica **Ok!** no balãozinho. **Ouvir** testa, **Voltar ao padrão** restaura o sininho.
   Se o Windows não conseguir tocar o formato, o app usa o sininho padrão.
-- Seus sons importados são copiados para `%APPDATA%\AgendaFofa\sounds\`, então pode apagar o original.
+- Seus sons importados são copiados para `%APPDATA%\Remember\sounds\`, então pode apagar o original.
 - Dá para **silenciar** tudo na mesma janela (os balõezinhos continuam aparecendo).
 
 ---
@@ -131,7 +131,7 @@ cada um com balãozinho no canto da tela. **Soneca** adia 5 minutos.
 
 ## 6. Onde ficam seus dados
 
-`%APPDATA%\AgendaFofa\` → `agenda.db` (seus eventos), `token.json` (login do Google),
+`%APPDATA%\Remember\` → `agenda.db` (seus eventos), `token.json` (login do Google),
 `credentials.json` (a chave do passo 3), `sounds\`.
 Para **começar do zero**, feche o app e apague essa pasta.
 
